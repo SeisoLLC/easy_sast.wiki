@@ -23,6 +23,9 @@ There are four methods for configuring `easy_sast`, and each step overwrites any
 
 
 ## Configuration File
+To use a config file, volume mount it to `/usr/src/app/config.yml` during your `docker run` or `COPY` it into the container during your `build`.
+
+Here is an example valid config file:
 ```
 ---
 apis:
