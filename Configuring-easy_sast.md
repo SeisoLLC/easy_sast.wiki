@@ -2,7 +2,7 @@ There are four methods for configuring `easy_sast`, and each step overwrites any
 1.  **Default configurations** stored in the API classes and in a default configuration dictionary.
 1.  A **configuration file** which defaults to `config.yml`.  An example is provided as `config_example.yml` in the base of this project. 
 1.  **Environment variables** for passing API key IDs and secrets without storing them on disk.
-1.  **Command-line arguments** which can be passed into the docker container and are detailed in [usage](https://github.com/SeisoLLC/easy_sast/blob/dev/README.md#usage).
+1.  **Command-line arguments** which can be passed into the docker container and are detailed in [usage](https://github.com/SeisoLLC/easy_sast/blob/master/README.md#usage).
 
 ## Default configurations
 | Option                                | Default value                                               |
@@ -79,4 +79,4 @@ workflow:
  - `VERACODE_API_KEY_SECRET`
 
 ## Command-Line Arguments
-See [usage](https://github.com/SeisoLLC/easy_sast/blob/dev/README.md#usage).
+See [usage](https://github.com/SeisoLLC/easy_sast/blob/master/README.md#usage).
