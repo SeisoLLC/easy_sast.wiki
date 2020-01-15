@@ -12,10 +12,10 @@ If you see any part of this project which isn't being appropriately tested or va
 ## Workflows
 Currently there are two built-in workflows: check_compliance and submit_artifacts.
 - `check_compliance` will query the SAST product and identify whether or not the provided app_id is considered 'in compliance' with the policy of the SAST vendor.  `easy_sast` makes no judgements as to what compliance means, and defers to the configuration of the application within the SAST vendor.
-- `submit_artifacts` creates a new scan within the SAST product and submits all of the provided artifacts (see the [`build_dir` configuration option](https://github.com/SeisoLLC/easy_sast#usage)) appropriately.
+- `submit_artifacts` creates a new scan within the SAST product and submits all of the provided artifacts (see the [`build_dir` configuration option](../Configuring-easy_sast)) appropriately.
 
 ## Runtime
-The entrypoint for the easy_sast container is the top level `main.py`, which is a Python script that uses SAST module(s), such as `veracode/`.  Any arguments provided after your `docker run` command are passed directly to `main.py`, which is then [applied to the configuration](https://github.com/SeisoLLC/easy_sast/wiki/Configuring-easy_sast) appropriately.
+The entrypoint for the easy_sast container is the top level `main.py`, which is a Python script that uses SAST module(s), such as `veracode/`.  Any arguments provided after your `docker run` command are passed directly to `main.py`, which is then [applied to the configuration](../Configuring-easy_sast) appropriately.
 
 In order to override the default entrypoint, you can use `--entrypoint` during your `docker run` statement to run anything that exists within the image.
 
