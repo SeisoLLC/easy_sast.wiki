@@ -22,7 +22,7 @@ In order to override the default entrypoint, you can use `--entrypoint` during y
 ## Configuring your development environment
 This project intentionally requires very little of the host in order to develop it by using Docker.  You should be able to install the [prereqs as outlined in the README](https://github.com/seisollc/easy_sast#prerequisites) and be ready to do any testing or development on the project.
 
-However, there is at least one additional configuration to consider.  Consider running `make init` after cloning the repository, which will set up `pre-commit`, `commit-msg`, and `post-rewrite` local git hooks for validation.
+However, there is at least one additional configuration to consider.  Running `make init` after cloning the repository will set up `pre-commit`, `commit-msg`, and `post-rewrite` local git hooks for validation in line with the current `easy_sast` ci pipeline.
 
 ## Python
 The `veracode/` folder is a standalone module, as we expect in the future there may be numerous vendors which this project can integrate with.  All of the associated tests for the `veracode/` folder are currently located in `tests/` and are prefaced by `test_`.
