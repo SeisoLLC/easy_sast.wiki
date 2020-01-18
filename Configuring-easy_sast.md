@@ -15,7 +15,7 @@ There are four methods for configuring `easy_sast`, and each step overwrites any
 | `build_id`                            | `datetime.utcnow().strftime('%F_%H-%M-%S')`                 |
 | `config_file`                         | `./config.yml`                                              |
 | `auto_scan`                           | `True`                                                      |
-| `sandbox`                             | `None`                                                      |
+| `sandbox_id`                          | `None`                                                      |
 | `scan_all_nonfatal_top_level_modules` | `True`                                                      |
 | `ignore_compliance_status`            | `False`                                                     |
 | `loglevel`                            | `"WARNING"`                                                 |
