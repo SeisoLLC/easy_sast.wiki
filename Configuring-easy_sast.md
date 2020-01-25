@@ -1,6 +1,6 @@
 There are four methods for configuring `easy_sast`, and each step overwrites any overlapping configurations from prior steps.
 1.  **Default configurations** stored in the API classes and in a default configuration dictionary.
-1.  A **configuration file** which defaults to `config.yml`.  An example is provided as `config_example.yml` in the base of this project. 
+1.  A **configuration file** which defaults to `easy_sast.yml`.  An example is provided as `easy_sast_example.yml` in the base of this project. 
 1.  **Environment variables** for passing API key IDs and secrets without storing them on disk.
 1.  **Command-line arguments** which can be passed into the docker container and are detailed in [usage](https://github.com/SeisoLLC/easy_sast/blob/master/README.md#usage).
 
@@ -13,7 +13,7 @@ There are four methods for configuring `easy_sast`, and each step overwrites any
 | `base_url`                            | `"https://analysiscenter.veracode.com/api/"`                |
 | `build_dir`                           | `/build/`                                                   |
 | `build_id`                            | `datetime.utcnow().strftime('%F_%H-%M-%S')`                 |
-| `config_file`                         | `./config.yml`                                              |
+| `config_file`                         | `./easy_sast.yml`                                           |
 | `auto_scan`                           | `True`                                                      |
 | `sandbox_id`                          | `None`                                                      |
 | `scan_all_nonfatal_top_level_modules` | `True`                                                      |
@@ -24,7 +24,7 @@ There are four methods for configuring `easy_sast`, and each step overwrites any
 
 
 ## Configuration File
-To use a config file, volume mount it to `/usr/src/app/config.yml` during your `docker run` or `COPY` it into the container during your `build`.
+To use a config file, volume mount it to `/usr/src/app/easy_sast.yml` during your `docker run` or `COPY` it into the container during your `build`.
 
 Here is an example valid config file:
 ```
