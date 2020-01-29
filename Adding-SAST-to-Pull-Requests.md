@@ -1,4 +1,4 @@
-Using `easy_sast` to perform SAST on pull requests is supported through the `sandbox_name` configuration.  In Veracode, a sandbox is similar to an application, except that any vulnerabilities identified do not count against your application's compliance.  For more details, see Veracode's documentation [here](https://help.veracode.com/reader/zdrOx3qywJOe4bWidvJDdQ/BfG08aIb~Nm1hIDds2~ihg).
+Using `easy_sast` to perform SAST on pull requests is supported through the sandbox name configuration.  In Veracode, a sandbox is similar to an application, except that any vulnerabilities identified do not count against your application's compliance.  For more details, see Veracode's documentation [here](https://help.veracode.com/reader/zdrOx3qywJOe4bWidvJDdQ/BfG08aIb~Nm1hIDds2~ihg).
 
 Specify a sandbox name, either via:
 - `sandbox_name` under the `sandbox` api configuration in the config file.
