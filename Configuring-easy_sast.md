@@ -15,7 +15,7 @@ There are four methods for configuring `easy_sast`, and each step overwrites any
 | `build_id`                            | `datetime.utcnow().strftime('%F_%H-%M-%S')`                 |
 | `config_file`                         | `./easy_sast.yml`                                           |
 | `auto_scan`                           | `True`                                                      |
-| `sandbox_id`                          | `None`                                                      |
+| `sandbox_name`                        | `None`                                                      |
 | `scan_all_nonfatal_top_level_modules` | `True`                                                      |
 | `ignore_compliance_status`            | `False`                                                     |
 | `loglevel`                            | `"WARNING"`                                                 |
@@ -70,9 +70,19 @@ apis:
     app_id: "31337"
     build_dir: "/build/"
     build_id: "2037-03-13_03-14-15"
-    sandbox_id: "54321"
     scan_all_nonfatal_top_level_modules: True
     auto_scan: True
+  sandbox:
+    base_url: "https://analysiscenter.veracode.com/api/"
+    version: {
+              "createsandbox.do": "5.0",
+              "getsandboxlist.do": "5.0",
+              "promotesandbox.do": "5.0",
+              "updatesandbox.do": "5.0",
+              "deletesandbox.do": "5.0"
+             }
+    app_id: "31337"
+    sandbox_name: "fb/jonzeolla/name-of-branch"
 loglevel: "warning"
 workflow:
   - "submit_artifacts"
