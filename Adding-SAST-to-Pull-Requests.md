@@ -1,9 +1,9 @@
-Using `easy_sast` to perform SAST on pull requests is supported through the sandbox name configuration.  In Veracode, a sandbox is similar to an application, except that any vulnerabilities identified do not count against your application's compliance.  For more details, see Veracode's documentation [here](https://help.veracode.com/reader/zdrOx3qywJOe4bWidvJDdQ/BfG08aIb~Nm1hIDds2~ihg).
+Using `easy_sast` to perform SAST on pull requests is supported through the sandbox name configuration.  In Veracode, a sandbox is attached to an application, and is very similar except that any vulnerabilities identified in a sandbox do not count against your application's overall compliance.  For more details, see Veracode's documentation [here](https://help.veracode.com/reader/zdrOx3qywJOe4bWidvJDdQ/BfG08aIb~Nm1hIDds2~ihg).
 
-Specify a sandbox name, either via:
+There are two methods to specify a sandbox name:
 - `sandbox_name` under the `sandbox` api configuration in the config file.
 - `--sandbox-name` at the CLI.
 
-We recommend using a sandbox name that reflects your `git` repository and branch name, such as `easy_sast/fb/jonzeolla/a-thing` where `easy_sast` is the `git` repository name, and `fb/jonzeolla/a-thing` is the name of your feature branch.
+We recommend using a sandbox name that reflects your `git` repository and branch name, such as `easy_sast/fb/jonzeolla/a-thing` where `easy_sast` is the `git` repository name, and `fb/jonzeolla/a-thing` is the name of your feature branch.  This will ensure that sandboxes are easy to map to pull requests, and also accounts for microservices where you may have multiple `git` repos submitting code to a single Veracode application.
 
 When doing a Policy scan in Veracode you can only perform a single scan of an application at a time.  This is the same with sandbox scans, but `easy_sast` is configured to cancel any in progress builds if the sandbox feature is in use.  This allows you to push commits rapidly to your branch and to prioritize the latest commit.
