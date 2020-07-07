@@ -13,7 +13,7 @@ There are four methods for configuring `easy_sast`, and each step overwrites any
 | `base_url`                            | `"https://analysiscenter.veracode.com/api/"`                |
 | `build_dir`                           | `/build/`                                                   |
 | `build_id`                            | `datetime.utcnow().strftime('%F_%H-%M-%S')`                 |
-| `config_file`                         | `./easy_sast.yml`                                           |
+| `config-file`                         | `./easy_sast.yml`                                           |
 | `auto_scan`                           | `True`                                                      |
 | `sandbox_name`                        | `None`                                                      |
 | `scan_all_nonfatal_top_level_modules` | `True`                                                      |
