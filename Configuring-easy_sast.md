@@ -9,7 +9,7 @@ There are four methods for configuring `easy_sast`, and each step overwrites any
 |---------------------------------------|-------------------------------------------------------------|
 | `api_key_id`                          | `None`                                                      |
 | `api_key_secret`                      | `None`                                                      |
-| `app_id`                              | `None`                                                      |
+| `app_name`                            | `None`                                                      |
 | `base_url`                            | `"https://analysiscenter.veracode.com/api/"`                |
 | `build_dir`                           | `/build/`                                                   |
 | `build_id`                            | `datetime.utcnow().strftime('%F_%H-%M-%S')`                 |
@@ -42,7 +42,7 @@ apis:
               "summaryreportpdf.do": "4.0",
               "thirdpartyreportpdf.do": "4.0",
              }
-    app_id: "31337"
+    app_name: "TestApp"
     ignore_compliance_status: False
   upload:
     base_url: "https://analysiscenter.veracode.com/api/"
@@ -67,7 +67,7 @@ apis:
               "uploadfile.do": "5.0",
               "uploadlargefile.do": "5.0"
              }
-    app_id: "31337"
+    app_name: "TestApp"
     build_dir: "/build/"
     build_id: "2037-03-13_03-14-15"
     scan_all_nonfatal_top_level_modules: True
@@ -81,7 +81,7 @@ apis:
               "updatesandbox.do": "5.0",
               "deletesandbox.do": "5.0"
              }
-    app_id: "31337"
+    app_name: "TestApp"
     sandbox_name: "fb/jonzeolla/name-of-branch"
 loglevel: "warning"
 workflow:
